@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.spec
+data/*.db
+outputs/*.xlsx
+outputs/*.pdf
+.streamlit/

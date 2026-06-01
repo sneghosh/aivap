@@ -1,0 +1,37 @@
+app:
+  name: Enterprise AI Value Assessment Platform
+  abbreviation: AIVAP
+  database_url: sqlite:///data/aivap.db
+  currency: USD
+  discount_rate: 0.1
+
+ui:
+  primary_color: "#0b1f3a"
+  accent_color: "#12a5c7"
+  background_color: "#f7f9fc"
+
+llm_pricing:
+  GPT-5:
+    prompt_per_1k: 0.005
+    completion_per_1k: 0.015
+  GPT-4o:
+    prompt_per_1k: 0.0025
+    completion_per_1k: 0.01
+  Claude Opus:
+    prompt_per_1k: 0.015
+    completion_per_1k: 0.075
+  Claude Sonnet:
+    prompt_per_1k: 0.003
+    completion_per_1k: 0.015
+  Gemini 2.5 Pro:
+    prompt_per_1k: 0.0035
+    completion_per_1k: 0.0105
+  Gemini Flash:
+    prompt_per_1k: 0.00035
+    completion_per_1k: 0.00105
+  Llama:
+    prompt_per_1k: 0.0005
+    completion_per_1k: 0.0008
+  Mistral:
+    prompt_per_1k: 0.0007
+    completion_per_1k: 0.0011
